@@ -4,7 +4,7 @@ export default config({
   storage: {
     kind: 'github',
     repo: {
-      owner: process.env.NEXT_PUBLIC_KEYSTATIC_GITHUB_REPO_OWNER ?? 'saltagency',
+      owner: process.env.NEXT_PUBLIC_KEYSTATIC_GITHUB_REPO_OWNER ?? 'SALT-Agency-dev',
       name: process.env.NEXT_PUBLIC_KEYSTATIC_GITHUB_REPO_NAME ?? 'boatshed-capital',
     },
   },

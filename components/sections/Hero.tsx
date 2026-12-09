@@ -27,7 +27,7 @@ export default function Hero({ data }: { data: HeroData | null }) {
 
   return (
     <section id="who" className="t-navy" aria-labelledby="who-title" style={{ display: 'flex', flexWrap: 'wrap', borderTop: '1px solid rgba(160, 180, 194, 0.5)' }}>
-      <div style={{ flex: '1 1 560px', minWidth: 0, display: 'flex' }}>
+      <div style={{ flex: '1 1 520px', minWidth: 0, overflow: 'hidden', display: 'flex' }}>
         <div style={{ width: '100%', padding: 'clamp(56px, 8vw, 112px) var(--gutter) clamp(56px, 8vw, 112px) var(--edge)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
           <div className="bc-eyebrow">
             <span className="bc-eyebrow__section">{d.eyebrowSection}</span>

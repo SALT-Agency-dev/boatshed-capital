@@ -1,0 +1,19 @@
+eyebrowSection: Contact
+eyebrowPage: Get in touch
+headline: Investing in the rising tide.
+body: "Founders, researchers, co-investors and wholesale investors: tell us what you're working on."
+contacts:
+  - name: Hamish Howard
+    role: Partner
+    phone: +64 21 802 470
+    email: ""
+  - name: Dr Will McKay
+    role: Partner
+    phone: +64 21 112 2715
+    email: ""
+emailAddress: info@boatshedcapital.com
+emailDomain: boatshedcapital.com
+contactPhoto: /images/contact-bg.jpg
+formHeading: Send us a message
+formButtonText: Send message
+formSuccessMessage: "Thanks! We'll be in touch soon."

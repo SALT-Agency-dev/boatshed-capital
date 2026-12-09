@@ -1,0 +1,20 @@
+eyebrowSection: What we do
+eyebrowPage: Lifting baselines
+headline: We invest in scalable ventures that lift ocean health.
+body1: The world relies on the ocean more than it realises, and most of that reliance runs on inefficient, outdated technology. New Zealand has world-leading marine science that leaves the lab too rarely.
+body2: Boatshed backs early-stage ventures that lift ocean health and return capital, with the patience, expertise and hands-on support they actually need.
+pillarsHeading: Four strategic pillars
+pillarsTag: Pre-seed to Series A
+pillars:
+  - number: Pillar 01
+    title: Ocean data, analytics and monitoring
+    description: Ocean sensing, ports and logistics technology.
+  - number: Pillar 02
+    title: Aquaculture technology and fisheries transition
+    description: Seafood science, technology and hardware.
+  - number: Pillar 03
+    title: Biotechnology, marine bioproducts and fermentation
+    description: Biorefinery, fermentation and marine-derived alternatives.
+  - number: Pillar 04
+    title: Upstream innovation
+    description: Technologies providing ecological outcomes.

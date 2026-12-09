@@ -1,0 +1,19 @@
+name: Ocean Intelligence
+label: "Who we've invested in \xB7 First investment"
+logo: /images/ventures/ocean-intelligence-logo.png
+description: Developing and monetising data analytics from decades of marine research.
+tableRows:
+  - heading: Founders
+    value: Joel Bowater and Gabriel Valente
+  - heading: Origin
+    value: Cawthron Institute and Oceanum
+  - heading: Founded
+    value: 2023, Nelson
+  - heading: Pillar
+    value: "01 \xB7 Ocean data, analytics and monitoring"
+founders:
+  - name: Joel Bowater
+    photo: /images/ventures/joel-bowater.jpg
+  - name: Gabriel Valente
+    photo: /images/ventures/gabriel-valente.jpg
+order: 0

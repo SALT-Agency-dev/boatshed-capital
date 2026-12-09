@@ -1,0 +1,22 @@
+eyebrowSection: Investors
+eyebrowPage: Boatshed Capital Fund 1
+headline: A small, mission-aligned group of investors.
+body: Fund 1 is a New Zealand Limited Partnership with a term built for ventures that compound over 12 to 15 years. First close is planned for 1 July 2027.
+backgroundImage: /images/investors-bg.jpg
+cards:
+  - tag: Wholesale only
+    tagHighlight: true
+    title: Wholesale investors
+    description: Every investor qualifies under Schedule 1 of the Financial Markets Conduct Act 2013.
+  - tag: Mandate
+    tagHighlight: false
+    title: A blue or impact mandate
+    description: We focus on investors who already hold one, and who want returns and ocean health reported side by side.
+  - tag: Partnership
+    tagHighlight: false
+    title: More than capital
+    description: Capital is table stakes. We look for investors who bring meaningful value to the table, and decade-plus patience.
+ctaLabel: Interested in investing?
+ctaBody: Speak to Hamish or Will to find out how Fund 1 could fit alongside your existing portfolio.
+ctaButtonText: Get in touch
+ctaButtonHref: '#contact'

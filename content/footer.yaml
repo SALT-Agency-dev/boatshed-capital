@@ -1,0 +1,16 @@
+logoDark: /images/logo-dark.svg
+tagline: Specialist blue economy investors from Aotearoa New Zealand.
+companyName: Boatshed Capital Management Limited
+disclaimer: Information about Boatshed Capital Fund 1 is for wholesale investors only, within the meaning of Schedule 1 of the Financial Markets Conduct Act 2013. Nothing on this site is an offer of financial products.
+copyrightYear: "2026"
+emailAddress: info@boatshedcapital.com
+websiteUrl: boatshedcapital.com
+legalSections:
+  - heading: Not an offer
+    body: This website is not an offer of financial products and is not an invitation or solicitation to subscribe for or acquire any interest in Boatshed Capital Fund 1 (the Fund) or any other financial product, in New Zealand or any other jurisdiction. Any offer will be made only to wholesale investors under definitive offer documents, including the Limited Partnership Agreement.
+  - heading: Not advice
+    body: Nothing here is financial, investment, legal or tax advice. Recipients should make their own assessment and seek independent professional advice before making any investment decision.
+  - heading: Forward-looking statements
+    body: Targets, projections and other forward-looking statements reflect current assumptions, involve known and unknown risks and uncertainties, and are not guarantees of future performance. An investment in the Fund is speculative, illiquid and long-term, and investors may lose some or all of their capital.
+  - heading: Other jurisdictions
+    body: Distribution of this information outside New Zealand may be restricted by law. Nothing here constitutes an offer in any jurisdiction where it would be unlawful.

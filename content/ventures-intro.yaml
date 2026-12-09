@@ -1,0 +1,18 @@
+eyebrowSection: Ventures
+eyebrowPage: Who we invest in
+headline: Founders and researchers building the blue economy.
+body: "Any venture that utilises, enables or protects aquatic environments, from ocean to river to farm runoff. We've been where founders are, and they keep control of what matters."
+tableRows:
+  - heading: Stage
+    value: Pre-seed to Series A. We lead, then follow.
+  - heading: Geography
+    value: New Zealand first
+  - heading: First cheques
+    value: Up to NZD 1.5M, with 50% of the fund reserved for follow-on
+  - heading: Support
+    value: "Very hands-on: venture building and patient capital that enables rather than dictates growth"
+alsoLabel: Also in the boatshed
+alsoTags:
+  - Bio Innovations
+  - FIT_FISH
+  - Gyre

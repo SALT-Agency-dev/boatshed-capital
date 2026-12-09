@@ -1,0 +1,16 @@
+eyebrowSection: Why we do it
+eyebrowPage: Immense and underserved
+headline: The blue economy is immense and underserved.
+backgroundImage: /images/why-bg.jpg
+stats:
+  - figure: 7th
+    caption: "If the ocean were a country, its economy (US$2.5T a year) would be the world's 7th largest.\xB9"
+    highlight: false
+  - figure: 90%
+    caption: "Of global cargo is carried by sea.\xB2"
+    highlight: false
+  - figure: <2%
+    caption: "Of global climate finance goes to ocean-based solutions.\xB3"
+    highlight: true
+pullQuote: Blue economy industries run on inefficient, outdated technology. The opportunity for improvement is substantial.
+footnotes: "\xB9 BCG and WWF, Reviving the Ocean Economy (2015). \xB2 IMO, via UN News (May 2025). \xB3 Ocean Conservancy (2025), citing Project Syndicate (2024)."

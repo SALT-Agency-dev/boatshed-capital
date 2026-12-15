@@ -13,10 +13,28 @@ export default config({
     navigation: {
       Pages: ['hero', 'what', 'whyStats', 'whyCapital', 'venturesIntro', 'investors', 'contact', 'footer'],
       Collections: ['team', 'ventures'],
+      Settings: ['settings'],
     },
   },
 
   singletons: {
+    settings: singleton({
+      label: 'Site settings — Go live',
+      path: 'content/settings',
+      schema: {
+        siteLive: fields.checkbox({
+          label: 'Site is live',
+          description:
+            'Leave unticked while content is in progress: the public sees the coming-soon page, while anyone signed in to Keystatic sees the full site. Tick and save to launch (live in about a minute).',
+          defaultValue: false,
+        }),
+        comingSoonHeadline: fields.text({ label: 'Coming-soon headline', defaultValue: 'Coming soon.' }),
+        comingSoonMessage: fields.text({ label: 'Coming-soon message', multiline: true }),
+        comingSoonEmail: fields.text({ label: 'Contact email shown on coming-soon page (optional)' }),
+      },
+    }),
+
+
     hero: singleton({
       label: 'Hero — Who we are',
       path: 'content/hero',

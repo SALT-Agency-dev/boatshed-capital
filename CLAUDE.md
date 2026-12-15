@@ -109,6 +109,19 @@ Each collection item is a separate YAML file in its subdirectory.
 
 ---
 
+## Coming-soon mode (go-live switch)
+
+`content/settings.yaml` (CMS: Settings → "Site settings — Go live") controls whether the site is public.
+
+- `siteLive: false` → the public sees `components/ComingSoon.tsx` (marked `noindex`). Editors signed in to `/keystatic` see the full site with a yellow `PreviewBar` on top.
+- `siteLive: true` → everyone sees the full site, and `/` is prerendered statically again.
+
+How editors are recognised (`lib/editorAccess.ts`): Keystatic sets the `keystatic-gh-access-token` cookie on `/` at sign-in. The page checks that token against the GitHub API and requires `permissions.push` on the content repo; results are cached for 5 minutes. The token lasts ~8h and is renewed whenever the editor opens `/keystatic`.
+
+`next.config.ts` includes `content/**` in the server bundle (`outputFileTracingIncludes`) because the page reads YAML at request time while hidden. Keep that if you move content.
+
+---
+
 ## How to add a text field to an existing section
 
 **Example: add a "subheadline" field to the Hero section.**

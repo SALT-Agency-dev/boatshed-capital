@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Inter, Manrope } from 'next/font/google'
+import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' })
@@ -23,6 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" style={{ '--font-headline': `${inter.style.fontFamily}, Arial, sans-serif`, '--font-body': `${manrope.style.fontFamily}, Arial, sans-serif` } as React.CSSProperties}>
       <body className={`${inter.variable} ${manrope.variable}`}>
         {children}
+        <Analytics />
       </body>
     </html>
   )

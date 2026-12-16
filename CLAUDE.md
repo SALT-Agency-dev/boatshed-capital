@@ -14,6 +14,8 @@ This is the website for Boatshed Capital, a specialist blue economy investment f
 | Fonts | Inter (headlines) + Manrope (body) via `next/font/google` |
 | Email | Resend |
 | Deployment | Vercel, auto-deploys on push to `main` |
+| Analytics | Vercel Analytics (`<Analytics />` in `app/layout.tsx`) |
+| DNS | GoDaddy (apex A → Vercel; `www` redirects to apex in Vercel) |
 | Images | Stored in `public/images/`, served at `/images/` |
 
 ---
@@ -23,8 +25,8 @@ This is the website for Boatshed Capital, a specialist blue economy investment f
 ```
 keystatic.config.ts        ← CMS schema: every editable field is defined here
 app/
-  layout.tsx               ← Root layout: fonts, metadata
-  page.tsx                 ← Home page (server component, reads all content)
+  layout.tsx               ← Root layout: fonts, metadata, Vercel <Analytics />
+  page.tsx                 ← Home page (server component, reads all content; coming-soon gate)
   globals.css              ← Full design system: tokens, typography, components
   keystatic/               ← Keystatic admin UI (/keystatic route)
   api/
@@ -41,7 +43,13 @@ components/
     Investors.tsx
     Contact.tsx
   RooflinePattern.tsx      ← SVG boatshed roofline decorative grid
+  Nav.tsx / Footer.tsx     ← Site header and footer
+  ComingSoon.tsx           ← Public holding page while the site is not live
+  PreviewBar.tsx           ← Yellow bar shown to signed-in editors while not live
+lib/
+  editorAccess.ts          ← isEditor(): verifies the Keystatic login cookie with GitHub
 content/
+  settings.yaml            ← Go-live switch + coming-soon text
   hero.yaml                ← Editable content for each section
   what.yaml
   why-stats.yaml
@@ -98,6 +106,7 @@ Each singleton maps to one YAML file and one section component.
 | `investors` | Investors | `content/investors.yaml` | `Investors.tsx` |
 | `contact` | Contact | `content/contact.yaml` | `Contact.tsx` |
 | `footer` | Footer | `content/footer.yaml` | *(inline in page)* |
+| `settings` | Site settings — Go live | `content/settings.yaml` | `ComingSoon.tsx` (see Coming-soon mode) |
 
 ### Collections (repeating items)
 Each collection item is a separate YAML file in its subdirectory.
@@ -305,8 +314,21 @@ npm run dev
 
 For local CMS access, change `storage.kind` in `keystatic.config.ts` to `'local'` temporarily. Revert before pushing.
 
+`npm run build` fails locally ("Missing required config in Keystatic API setup") unless `KEYSTATIC_GITHUB_CLIENT_ID`, `KEYSTATIC_GITHUB_CLIENT_SECRET` and `KEYSTATIC_SECRET` are set. Placeholder values are fine for a build check. Next.js may also rewrite `tsconfig.json` and create `next-env.d.ts` during a build; don't commit those changes.
+
 ---
 
 ## CMS login
 
-Navigate to `https://boatshedcapital.com/keystatic`. Sign in with a GitHub account that has write access to `SALT-Agency-dev/boatshed-capital`. To give a new editor access, add their GitHub username as a collaborator on the repo (Settings → Collaborators → Write access).
+Navigate to `https://boatshedcapital.com/keystatic`. Sign in with a GitHub account that has write access to `SALT-Agency-dev/boatshed-capital`. To give a new editor access, add their GitHub username as a collaborator on the repo (Settings → Collaborators → Write access). They accept the invite while signed in to that account, then authorise the Keystatic app on first sign-in.
+
+How sign-in works and what it depends on:
+
+- Keystatic uses a **GitHub App** (client ID starts with `Iv`), not an OAuth App. The app is installed on this repo with Contents read/write.
+- **The GitHub App must be public** (App settings → Advanced → Make public). While it's private ("Only on this account"), anyone other than the owning account gets a GitHub 404 at `github.com/login/oauth/authorize?...`. Making it public doesn't widen content access, which still needs the app installed on the repo plus a collaborator with write access.
+- Keystatic builds the OAuth callback from the request's domain, so every domain used for `/keystatic` needs `https://<domain>/api/keystatic/github/oauth/callback` in the GitHub App's callback URLs. `www` redirects to the apex domain in Vercel, so it doesn't need an entry.
+- Troubleshooting a 404:
+  - On the GitHub authorize page: the app is private.
+  - On a GitHub invite link: wrong GitHub account signed in.
+  - "Not Found" inside Keystatic: signed in before accepting the invite, so sign out of Keystatic and sign in again.
+  - On `boatshedcapital.com/keystatic` itself: DNS. GoDaddy's "WebsiteBuilder Site" A record must not exist.
